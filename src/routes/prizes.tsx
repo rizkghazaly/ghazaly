@@ -274,7 +274,7 @@ function PrizesPage() {
             <Link to="/" className="hover:text-foreground">Portfolio</Link>
             <Link to="/prizes" aria-current="page" className="text-foreground">Prizes</Link>
             <Link to="/about" className="hover:text-foreground">About Me</Link>
-            <a href="/mandara-villa.html" className="transition-colors hover:text-foreground">AI</a>
+            <a href="/mandara-villa.html#3d-entrance" className="transition-colors hover:text-foreground">AI</a>
             <ThemeToggle />
           </nav>
         </div>

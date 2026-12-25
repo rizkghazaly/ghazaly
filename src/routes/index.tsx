@@ -405,12 +405,12 @@ function Index() {
             <a href="#work" className="text-foreground transition-colors hover:text-primary">Portfolio</a>
             <Link to="/prizes" className="transition-colors hover:text-foreground">Prizes</Link>
             <Link to="/about" className="transition-colors hover:text-foreground">About Me</Link>
-            <a href="/mandara-villa.html" className="transition-colors hover:text-foreground">AI</a>
+            <a href="/mandara-villa.html#3d-entrance" className="transition-colors hover:text-foreground">AI</a>
           </nav>
           <div className="flex items-center gap-2.5">
             <Link to="/prizes" className="text-link md:hidden">Prizes</Link>
             <Link to="/about" className="text-link md:hidden">About Me</Link>
-            <a href="/mandara-villa.html" className="text-link md:hidden">AI</a>
+            <a href="/mandara-villa.html#3d-entrance" className="text-link md:hidden">AI</a>
             <ThemeToggle />
             <a className="button-dark" href="#contact">Contact <ArrowUpRight size={14} aria-hidden="true" /></a>
           </div>
