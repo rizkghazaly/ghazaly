@@ -395,7 +395,7 @@ function Index() {
       <div className="ambient ambient-three" aria-hidden="true" />
 
       <header className="relative z-20 mx-auto max-w-[1200px] px-4 pt-4 sm:px-6 sm:pt-7">
-        <div className="glass flex min-h-16 items-center justify-between rounded-2xl px-4 sm:px-6">
+        <div className="glass flex min-h-16 flex-wrap items-center justify-between gap-3 rounded-2xl px-4 py-3 sm:px-6">
           <a href="#top" className="flex items-baseline gap-2" aria-label="Ghazaly home">
             <span className="font-serif text-xl font-medium">Ghazaly
 </span>
@@ -405,10 +405,12 @@ function Index() {
             <a href="#work" className="text-foreground transition-colors hover:text-primary">Portfolio</a>
             <Link to="/prizes" className="transition-colors hover:text-foreground">Prizes</Link>
             <Link to="/about" className="transition-colors hover:text-foreground">About Me</Link>
+            <a href="/mandara-villa.html" className="transition-colors hover:text-foreground">AI</a>
           </nav>
           <div className="flex items-center gap-2.5">
             <Link to="/prizes" className="text-link md:hidden">Prizes</Link>
             <Link to="/about" className="text-link md:hidden">About Me</Link>
+            <a href="/mandara-villa.html" className="text-link md:hidden">AI</a>
             <ThemeToggle />
             <a className="button-dark" href="#contact">Contact <ArrowUpRight size={14} aria-hidden="true" /></a>
           </div>

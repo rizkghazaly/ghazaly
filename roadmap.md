@@ -19,3 +19,5 @@
 - [x] Replace the Town Center design-phase render with the new counter/timber-wall view and add its hover motion preview.
 - [x] Add hover motion previews to both Al Ehsa café interior renders.
 - [x] Add the unchanged Mandara Villa presentation and cover; verify both project-page links, browser back and drawing tabs. Full 3D rotation remains unverified because the graphics-heavy viewer stalls the headless test browser.
+
+- [x] Replace the standalone villa presentation unchanged, move access to AI navigation and verify floor levels, layers, elevations, browser back, desktop/mobile links and portfolio separation. Full 3D rotation remains unverified.

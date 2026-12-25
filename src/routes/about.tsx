@@ -35,6 +35,7 @@ function AboutPage() {
             <Link to="/" className="transition-colors hover:text-foreground">Portfolio</Link>
             <Link to="/prizes" className="transition-colors hover:text-foreground">Prizes</Link>
             <Link to="/about" aria-current="page" className="text-foreground">About Me</Link>
+            <a href="/mandara-villa.html" className="transition-colors hover:text-foreground">AI</a>
           </nav>
           <ThemeToggle />
         </div>

@@ -234,35 +234,6 @@ function MandaraVilla() {
         </dl>
       </section>
 
-      <section className="relative z-10 mx-auto max-w-[1200px] px-6 pb-16">
-        <a
-          href="/mandara-villa.html"
-          tabIndex={-1}
-          aria-hidden="true"
-          className="glass block overflow-hidden rounded-[26px] p-2.5"
-        >
-          <img
-            src="/mandara-villa-cover.jpg"
-            alt=""
-            width={2000}
-            height={1050}
-            fetchPriority="high"
-            className="h-auto w-full rounded-[18px]"
-          />
-        </a>
-        <div className="mt-6 flex flex-wrap items-end justify-between gap-6">
-          <div>
-            <h2 className="font-serif text-3xl font-light">The villa in 3D</h2>
-            <p className="mt-3 max-w-2xl text-sm leading-7 text-muted-foreground">
-              Walk around the house at golden hour or dusk, then open its floor plans, elevations and sections.
-            </p>
-          </div>
-          <a href="/mandara-villa.html" className="button-dark">
-            Open the 3D model <ArrowUpRight size={15} aria-hidden="true" />
-          </a>
-        </div>
-      </section>
-
       <section className="relative z-10 mx-auto max-w-[1200px] px-6 pb-10">
         <div className="glass relative overflow-hidden rounded-[26px] p-2.5">
           <img
