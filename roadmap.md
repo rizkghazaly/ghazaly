@@ -18,3 +18,4 @@
 - [x] Add hover motion previews to the Millennium Business Centre bar and wide dining renders.
 - [x] Replace the Town Center design-phase render with the new counter/timber-wall view and add its hover motion preview.
 - [x] Add hover motion previews to both Al Ehsa café interior renders.
+- [x] Add the unchanged Mandara Villa presentation and cover; verify both project-page links, browser back and drawing tabs. Full 3D rotation remains unverified because the graphics-heavy viewer stalls the headless test browser.
