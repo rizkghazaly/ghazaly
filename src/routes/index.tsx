@@ -3,7 +3,6 @@ import { ArrowDownRight, ArrowUpRight, Pause, Play } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 import { Button } from "@/components/ui/button";
-import { ThemeToggle } from "@/components/theme-toggle";
 import { ResidentialCollection } from "@/components/exterior/residential-collection";
 import { SenegalTower } from "@/components/exterior/senegal-tower";
 import { CryptoBusinessCenter } from "@/components/exterior/crypto-business-center";
@@ -394,28 +393,6 @@ function Index() {
       <div className="ambient ambient-two" aria-hidden="true" />
       <div className="ambient ambient-three" aria-hidden="true" />
 
-      <header className="relative z-20 mx-auto max-w-[1200px] px-4 pt-4 sm:px-6 sm:pt-7">
-        <div className="glass flex min-h-16 flex-wrap items-center justify-between gap-3 rounded-2xl px-4 py-3 sm:px-6">
-          <a href="#top" className="flex items-baseline gap-2" aria-label="Ghazaly home">
-            <span className="font-serif text-xl font-medium">Ghazaly
-</span>
-            <span className="hidden text-[11px] uppercase tracking-[0.22em] text-muted-foreground sm:inline">Architecture</span>
-          </a>
-          <nav aria-label="Primary navigation" className="hidden items-center gap-8 text-[13px] font-medium text-muted-foreground md:flex">
-            <a href="#work" className="text-foreground transition-colors hover:text-primary">Portfolio</a>
-            <Link to="/prizes" className="transition-colors hover:text-foreground">Prizes</Link>
-            <Link to="/about" className="transition-colors hover:text-foreground">About Me</Link>
-            <a href="/mandara-villa.html#3d-entrance" className="transition-colors hover:text-foreground">AI</a>
-          </nav>
-          <div className="flex items-center gap-2.5">
-            <Link to="/prizes" className="text-link md:hidden">Prizes</Link>
-            <Link to="/about" className="text-link md:hidden">About Me</Link>
-            <a href="/mandara-villa.html#3d-entrance" className="text-link md:hidden">AI</a>
-            <ThemeToggle />
-            <a className="button-dark" href="#contact">Contact <ArrowUpRight size={14} aria-hidden="true" /></a>
-          </div>
-        </div>
-      </header>
 
       <section id="top" className="relative z-10 mx-auto max-w-[1200px] px-6 pb-16 pt-14 sm:pt-20 lg:pb-20">
         <div className="grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">

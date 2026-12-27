@@ -1,7 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowUpRight, Box, DraftingCompass, Layers3, Mail, Workflow } from "lucide-react";
 import { HouseAnimation } from "@/components/house-construction/house-animation";
-import { ThemeToggle } from "@/components/theme-toggle";
 import { Button } from "@/components/ui/button";
 
 const description = "Rizk Ghazaly — architect, interior designer and spatial visualizer with 10+ years of practice, a Master’s in Bio-Digital Architecture and PMP accreditation.";
@@ -28,18 +27,6 @@ const services = [
 function AboutPage() {
   return (
     <main className="min-h-screen overflow-hidden bg-background text-foreground">
-      <header className="relative z-20 mx-auto max-w-[1200px] px-4 pt-4 sm:px-6 sm:pt-7">
-        <div className="glass flex min-h-16 flex-wrap items-center justify-between gap-3 rounded-2xl px-4 py-3 sm:px-6">
-          <Link to="/" className="font-serif text-xl font-medium" aria-label="Ghazaly home">Ghazaly</Link>
-          <nav aria-label="Primary navigation" className="order-3 flex w-full justify-center gap-6 text-[13px] font-medium text-muted-foreground sm:order-none sm:w-auto">
-            <Link to="/" className="transition-colors hover:text-foreground">Portfolio</Link>
-            <Link to="/prizes" className="transition-colors hover:text-foreground">Prizes</Link>
-            <Link to="/about" aria-current="page" className="text-foreground">About Me</Link>
-            <a href="/mandara-villa.html#3d-entrance" className="transition-colors hover:text-foreground">AI</a>
-          </nav>
-          <ThemeToggle />
-        </div>
-      </header>
 
       <section className="about-introduction relative isolate mx-auto max-w-[1400px]">
         <div className="about-copy relative z-10 mx-auto max-w-[1200px] px-6 pt-14 sm:pt-20">

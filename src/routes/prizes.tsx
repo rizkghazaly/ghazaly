@@ -1,7 +1,6 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import { ArrowLeft, ArrowUpRight, Award } from "lucide-react";
 
-import { ThemeToggle } from "@/components/theme-toggle";
 import cyberSirenBadge from "@/assets/prize-cybersiren.jpg.asset.json";
 import decentrapepeBadge from "@/assets/prize-decentrapepe-world.jpg.asset.json";
 import spaceRaceBadge from "@/assets/prize-space-race.jpg.asset.json";
@@ -262,23 +261,6 @@ function PrizesPage() {
       <div className="ambient ambient-two" aria-hidden="true" />
       <div className="ambient ambient-three" aria-hidden="true" />
 
-      <header className="relative z-20 mx-auto max-w-[1200px] px-4 pt-4 sm:px-6 sm:pt-7">
-        <div className="glass flex min-h-16 items-center justify-between rounded-2xl px-4 sm:px-6">
-          <Link to="/" className="flex items-baseline gap-2" aria-label="Ghazaly home">
-            <span className="font-serif text-xl font-medium">Ghazaly</span>
-            <span className="hidden text-[11px] uppercase tracking-[0.22em] text-muted-foreground sm:inline">
-              Architecture
-            </span>
-          </Link>
-          <nav aria-label="Primary navigation" className="flex flex-wrap items-center justify-end gap-3 text-xs font-medium text-muted-foreground sm:gap-6">
-            <Link to="/" className="hover:text-foreground">Portfolio</Link>
-            <Link to="/prizes" aria-current="page" className="text-foreground">Prizes</Link>
-            <Link to="/about" className="hover:text-foreground">About Me</Link>
-            <a href="/mandara-villa.html#3d-entrance" className="transition-colors hover:text-foreground">AI</a>
-            <ThemeToggle />
-          </nav>
-        </div>
-      </header>
 
       <section className="relative z-10 mx-auto max-w-[1200px] px-6 pb-16 pt-16 sm:pb-20 sm:pt-24">
         <div className="grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-end">

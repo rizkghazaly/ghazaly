@@ -14,3 +14,5 @@
 - Render the About scene's sun in a separate unmasked SVG layer sharing the scenery's viewBox and clock, so the soft scenery edges cannot hide its sunrise-to-sunset arc.
 - Exterior project content lives in src/components/exterior/* (with an `embedded` prop) so the homepage Exterior tab shows every exterior project in full while /projects/* routes stay as standalone pages; add new exterior projects there and list them in index.tsx.
 - Keep the supplied Mandara Villa presentation unchanged in public/mandara-villa.html and its cover in public/mandara-villa-cover.jpg; open it through plain anchors, not the React router or an iframe, to preserve its self-contained viewer.
+
+- Main website navigation is rendered once by the root layout through SiteHeader; the standalone AI ribbon mirrors its grid measurements so links remain aligned across pages.
