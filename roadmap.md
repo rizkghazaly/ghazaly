@@ -22,4 +22,4 @@
 
 - [x] Replace the standalone villa presentation unchanged, move access to AI navigation and verify floor levels, layers, elevations, browser back, desktop/mobile links and portfolio separation. Full 3D rotation remains unverified.
 
-- [ ] Verify consistent main navigation positions across Portfolio, Prizes, About Me and AI on desktop and mobile.
+- [x] Verify consistent main navigation positions across Portfolio, Prizes, About Me and AI on desktop and mobile.
